@@ -372,7 +372,5 @@ This is how the bot helps to minimise the number of transactions you would need 
 
 ## Appendices
 
-Here are some information for your reference:
-
 - [Supported Time Zones](https://github.com/kevinchangjk/PayScribe/wiki/Time-Zones)
 - [Supported Currencies](https://github.com/kevinchangjk/PayScribe/wiki/Currencies)
