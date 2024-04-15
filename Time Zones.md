@@ -11,11 +11,9 @@ E.g. Africa/Abidjan — Abidjan
 ## All Time Zones
 
 - **Africa/Abidjan** — Abidjan
-- **Africa/Abidjan** — Abidjan
 - **Africa/Accra** — Accra
 - **Africa/Addis_Ababa** — Addis Ababa
 - **Africa/Algiers** — Algiers
-- **Africa/Asmara** — Asmara
 - **Africa/Asmera** — Asmera
 - **Africa/Bamako** — Bamako
 - **Africa/Bangui** — Bangui
