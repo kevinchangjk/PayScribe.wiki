@@ -1,3 +1,5 @@
+![PayScribe Logo](./assets/logo-color.png)
+
 # PayScribe
 
 _Track your Telegram group payments right in the chat._
@@ -10,7 +12,7 @@ _Track your Telegram group payments right in the chat._
 
 1. [Features](#features)
 2. [Getting Started as a User](#getting-started-as-a-user)\
-   a. [Bot Commands](#bot-commands)
+   a. [Bot Commands](#bot-commands)\
    b. [User Guide](#user-guide)
 3. [For Developers](#for-developers)\
    a. [Setup](#setup)\
