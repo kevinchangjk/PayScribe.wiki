@@ -272,7 +272,7 @@ She then enters:
 @Charles 3
 
 **PayScribe** will sum up the proportions, recognise that there are 20 "portions", and calculate that each "portion" is worth $0.50.
-Then, Alice will be given 20 "portions" of $0.50, or $10, Bob will be given 7 "portions" of $0.50, $3.50, and so on.
+Then, Alice will be given 10 "portions" of $0.50, or $5, Bob will be given 7 "portions" of $0.50, $3.50, and so on.
 
 **Example (Payment involving taxes/tips)**:
 
