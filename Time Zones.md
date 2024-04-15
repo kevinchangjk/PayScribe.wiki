@@ -4,7 +4,7 @@
 
 Below is a list of the time zones that are supported, along with the corresponding tag that the bot recognises:
 
-E.g. **Abifjan** — Africa/Abidjan
+E.g. **Abidjan** — Africa/Abidjan
 
 **PayScribe** recognises "Abidjan", and will configure to "Africa/Abidjan".
 
