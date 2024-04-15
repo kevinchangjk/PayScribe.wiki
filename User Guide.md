@@ -6,25 +6,34 @@ Here, we will take a look at the various ways that **PayScribe** can help you wh
 
 ## Table of Contents
 
-1. [Using the Bot](#using-the-bot)
-2. [Commands](#commands)\
-   a. [Start](#start)\
-   b. [Help](#help)\
-   c. [Add Payment](#add-payment)\
-   d. [Pay Back](#pay-back)\
-   e. [View Payments](#view-payments)\
-   f. [Edit Payment](#edit-payment)\
-   g. [Delete Payment](#delete-payment)\
-   h. [View Balances](#view-balances)\
-   i. [Settings](#settings)\
-   j. [Cancel](#cancel)
-3. [Payments](#payments)
-4. [Balances](#balances)
-5. [Bot Settings](#bot-settings)
-6. [FAQ](#frequently-asked-questions)
-7. [Appendices](#appendices)\
-   a. [Supported Time Zones](https://github.com/kevinchangjk/PayScribe/wiki/Time-Zones)\
-   b. [Supported Currencies](https://github.com/kevinchangjk/PayScribe/wiki/Currencies)
+1.  [Using the Bot](#using-the-bot)\
+    a. [Adding into Chats](#adding-into-chats)\
+    b. [Interacting with the Bot](#interacting-with-the-bot)
+2.  [Commands](#commands)\
+    a. [Start](#start)\
+    b. [Help](#help)\
+    c. [Add Payment](#add-payment)\
+    d. [Pay Back](#pay-back)\
+    e. [View Payments](#view-payments)\
+    f. [Edit Payment](#edit-payment)\
+    g. [Delete Payment](#delete-payment)\
+    h. [View Balances](#view-balances)\
+    i. [Settings](#settings)\
+    j. [Cancel](#cancel)
+3.  [Payments](#payments)\
+    a. [Payment Details](#payment-details)\
+    b. [Splitting the Total](#splitting-the-total)
+4.  [Balances](#balances)\
+    a. [Mechanism](#mechanism)\
+    b. [Currency](#currency)
+5.  [Bot Settings](#bot-settings)\
+    a. [Time Zone](#time-zone)\
+    b. [Default Currency](#default-currency)\
+    c. [Currency Conversion](#currency-conversion)
+6.  [FAQ](#frequently-asked-questions)
+7.  [Appendices](#appendices)\
+    a. [Supported Time Zones](https://github.com/kevinchangjk/PayScribe/wiki/Time-Zones)\
+    b. [Supported Currencies](https://github.com/kevinchangjk/PayScribe/wiki/Currencies)
 
 ## Using the Bot
 
@@ -187,6 +196,8 @@ A payment comprises of the following items:
 - **Total**: The currency and total amount of the payment. The currency can be left blank, if you do not wish to specify.
 - **Split**: The distribution of the total amount of the payment.
 
+Take note that one payment can only be in a single currency.
+
 ### Splitting the Total
 
 When specifying the split of the payment, there are three provided methods of doing so:
@@ -280,13 +291,69 @@ Given the grand total of the meal (including the 15% tip), **PayScribe** can the
 
 ## Balances
 
+Balances are representations of how much each user owes one another in the group.
+
+### Mechanism
+
+The balances are updated with every new payment entry, every amendment to a previous payment entry, and every pay back.
+
+When such a change occurs, **PayScribe** will calculate the new balances from the most recently computed balances, using an algorithm to simplify the number of debts in total.
+Thus, you may notice that **PayScribe** says you owe someone you didn't owe before.
+
+That is a very common occurrence. Please trust in the algorithm, and that the balances are correct.
+
+### Currency
+
+By default, balances for different currencies are kept separate. This includes balances without currency specified.
+
+However, with [Currency Conversion](#currency-conversion), you can configure **PayScribe** to calculate balances in a single currency, thus simplifying your debts even further.
+
 ## Bot Settings
+
+Currently, there are three bot settings that can be configured per chat. These settings are group chat wide, and apply for every user in the chat.
 
 ### Time Zone
 
+You can set a common time zone for everyone in the group.
+
+This mainly helps with the display of the payment datetime, making it local to the group.
+
+In order to set the time zone, you would need to enter a tag corresponding to your time zone.
+To find the correct tag, please refer to the [list of supported time zones in the appendix](https://github.com/kevinchangjk/PayScribe/wiki/Time-Zones).
+
 ### Default Currency
 
+**PayScribe** [supports multiple currencies](https://github.com/kevinchangjk/PayScribe/wiki/Currencies).
+
+Usually, when making payment records, you can specify the currency of the cost explicitly by using the ISO 4217 code of the currency.
+
+However, you can also choose to leave it out, thus working with amounts that do not have a particular currency.
+
+**PayScribe** thus offers the option to set a default currency for the group.
+With this option enabled, whenever an amount is given without the currency, **PayScribe** will assume it uses the default currency.
+
+**Note**: When changing the default currency (or disabling it), it will only affect future payments. All past payments made with default currency will not be changed.
+
 ### Currency Conversion
+
+**PayScribe** [supports multiple currencies](https://github.com/kevinchangjk/PayScribe/wiki/Currencies).
+
+When calculating the balances for a group, with multiple currencies involved, it can be a lot simpler to convert all currencies to a single currency.
+This makes it much easier to pay back one another.
+
+**PayScribe** thus offers the option to enable currency conversion, and automatically convert to a common currency when calculating balances.
+
+**Using Default Currency**
+
+The common currency is taken to be the "Default Currency", and so the setting for "Default Currency" must be enabled with a valid currency.
+
+By default, the setting for "Default Currency" is disabled, and "Currency Conversion" is also disabled.
+If "Default Currency" is disabled while "Currency Conversion" is enabled, "Currency Conversion" will automatically be disabled.
+
+**Conversion Rates**
+
+**PayScribe** fetches hourly updates on the exchange rates between currencies.
+If you turn on currency conversion, you may notice that your debts fluctuate slightly even though no changes have occurred.
 
 ## Frequently Asked Questions (FAQ)
 
@@ -297,6 +364,11 @@ Have you checked that you are replying to the bot directly? By default, Telegram
 **Why is the bot responding to everything?**
 
 If you are facing this issue, chances are, you have given the bot admin rights! You can simply check your group settings, and revoke admin rights for **PayScribe**.
+
+**Why does the bot say that I owe User XXX? They never paid for me.**
+
+**PayScribe** uses an algorithm to simplify the debts of everyone in the group chat. You might see certain situations like this pop up, but they are very much expected.
+This is how the bot helps to minimise the number of transactions you would need to pay back everyone.
 
 ## Appendices
 
