@@ -4,175 +4,175 @@
 
 Below is a list of the currencies that are supported, along with the corresponding code that the bot recognises:
 
-E.g. USA Dollar — **USD**
+E.g. **USD** — USA Dollar
 
 **PayScribe** recognises "USD", and will configure to "USA Dollar".
 
 ## All Currencies
 
-- Afghan Afghani — **AFN**
-- Albanian Lek — **ALL**
-- Algerian Dinar — **DZD**
-- Angolan Kwanza — **AOA**
-- Argentine Peso — **ARS**
-- Armenian Dram — **AMD**
-- Aruban Florin — **AWG**
-- Australian Dollar — **AUD**
-- Azerbaijani Manat — **AZN**
-- Bahamian Dollar — **BSD**
-- Bahraini Dinar — **BHD**
-- Bangladeshi Taka — **BDT**
-- Barbados Dollar — **BBD**
-- Belarusian Ruble — **BYN**
-- Belize Dollar — **BZD**
-- Bermudian Dollar — **BMD**
-- Bhutanese Ngultrum — **BTN**
-- Bolivian Mvdol — **BOV**
-- Boliviano — **BOB**
-- Bosnia and Herzegovina Convertible Mark — **BAM**
-- Botswana Pula — **BWP**
-- Brazilian Real — **BRL**
-- Brunei Dollar — **BND**
-- Bulgarian Lev — **BGN**
-- Burundian Franc — **BIF**
-- CFA Franc — **XAF**
-- CFA Franc — **XOF**
-- CFP Franc — **XPF**
-- Cambodian Riel — **KHR**
-- Canadian Dollar — **CAD**
-- Cape Verdean Escudo — **CVE**
-- Cayman Islands Dollar — **KYD**
-- Chilean Peso — **CLP**
-- Colombian Peso — **COP**
-- Comoro Franc — **KMF**
-- Congolese Franc — **CDF**
-- Costa Rican Colon — **CRC**
-- Cuban Peso — **CUP**
-- Czech Koruna — **CZK**
-- Danish Krone — **DKK**
-- Djiboutian Franc — **DJF**
-- Dominican Peso — **DOP**
-- East Caribbean Dollar — **XCD**
-- Egyptian Pound — **EGP**
-- Eritrean Nakfa — **ERN**
-- Ethiopian Birr — **ETB**
-- Euro — **EUR**
-- Falkland Islands Pound — **FKP**
-- Fiji Dollar — **FJD**
-- Gambian Dalasi — **GMD**
-- Georgian Lari — **GEL**
-- Ghanaian Cedi — **GHS**
-- Gibraltar Pound — **GIP**
-- Guatemalan Quetzal — **GTQ**
-- Guinean Franc — **GNF**
-- Guyanese Dollar — **GYD**
-- Haitian Gourde — **HTG**
-- Honduran Lempira — **HNL**
-- Hong Kong Dollar — **HKD**
-- Hungarian Forint — **HUF**
-- Icelandic Króna — **ISK**
-- Indian Rupee — **INR**
-- Indonesian Rupiah — **IDR**
-- Iranian Rial — **IRR**
-- Iraqi Dinar — **IQD**
-- Israeli New Shekel — **ILS**
-- Jamaican Dollar — **JMD**
-- Japanese Yen — **JPY**
-- Jordanian Dinar — **JOD**
-- Kazakhstani Tenge — **KZT**
-- Kenyan Shilling — **KES**
-- Kuwaiti Dinar — **KWD**
-- Kyrgyzstani Som — **KGS**
-- Lao Kip — **LAK**
-- Lebanese Pound — **LBP**
-- Lesotho Loti — **LSL**
-- Liberian Dollar — **LRD**
-- Libyan Dinar — **LYD**
-- Macanese Pataca — **MOP**
-- Macedonian Denar — **MKD**
-- Malagasy Ariary — **MGA**
-- Malawian Kwacha — **MWK**
-- Malaysian Ringgit — **MYR**
-- Maldivian Rufiyaa — **MVR**
-- Mauritanian Ouguiya — **MRU**
-- Mauritian Rupee — **MUR**
-- Mexican Peso — **MXN**
-- Mexican Unidad de Inversion (UDI) — **MXV**
-- Moldovan Leu — **MDL**
-- Mongolian Tögrög — **MNT**
-- Moroccan Dirham — **MAD**
-- Mozambican Metical — **MZN**
-- Myanmar Kyat — **MMK**
-- Namibian Dollar — **NAD**
-- Nepalese Rupee — **NPR**
-- Netherlands Antillean Guilder — **ANG**
-- New Taiwan Dollar — **TWD**
-- New Zealand Dollar — **NZD**
-- Nicaraguan Córdoba — **NIO**
-- Nigerian Naira — **NGN**
-- North Korean Won — **KPW**
-- Norwegian Krone — **NOK**
-- Omani Rial — **OMR**
-- Pakistani Rupee — **PKR**
-- Panamanian Balboa — **PAB**
-- Papua New Guinean Kina — **PGK**
-- Paraguayan Guaraní — **PYG**
-- Peruvian Sol — **PEN**
-- Philippine Peso — **PHP**
-- Polish Złoty — **PLN**
-- Pound Sterling — **GBP**
-- Qatari Riyal — **QAR**
-- Romanian Leu — **RON**
-- Russian Ruble — **RUB**
-- Rwandan Franc — **RWF**
-- Saint Helena Pound — **SHP**
-- Salvadoran Colón — **SVC**
-- Samoan Tala — **WST**
-- Saudi Riyal — **SAR**
-- Serbian Dinar — **RSD**
-- Seychelles Rupee — **SCR**
-- Sierra Leonean leone (New Leone) — **SLE**
-- Sierra Leonean leone (Old Leone) — **SLL**
-- Singapore Dollar — **SGD**
-- Solomon Islands Dollar — **SBD**
-- Somalian Shilling — **SOS**
-- South African Rand — **ZAR**
-- South Korean Won — **KRW**
-- South Sudanese Pound — **SSP**
-- Sri Lankan Rupee — **LKR**
-- Sudanese Pound — **SDG**
-- Surinamese Dollar — **SRD**
-- Swazi Lilangeni — **SZL**
-- Swedish Krona — **SEK**
-- Swiss Franc — **CHF**
-- Syrian Pound — **SYP**
-- São Tomé and Príncipe Dobra — **STN**
-- Tajikistani Somoni — **TJS**
-- Tanzanian Shilling — **TZS**
-- Thai Baht — **THB**
-- Tongan Paʻanga — **TOP**
-- Trinidad and Tobago Dollar — **TTD**
-- Tunisian Dinar — **TND**
-- Turkish Lira — **TRY**
-- Turkmenistan Manat — **TMT**
-- Ugandan Shilling — **UGX**
-- Ukrainian Hryvnia — **UAH**
-- Unidad Previsional — **UYW**
-- Unidad de Fomento — **CLF**
-- Unidad de Valor Real (UVR) — **COU**
-- United Arab Emirates Dirham — **AED**
-- United States Dollar (Next Day) — **USN**
-- United States Dollar — **USD**
-- Uruguay Peso en Unidades Indexadas (URUIURUI) — **UYI**
-- Uruguayan Peso — **UYU**
-- Uzbekistani Sum — **UZS**
-- Vanuatu Vatu — **VUV**
-- Venezuelan Digital — **VED**
-- Venezuelan Sovereign — **VES**
-- Vietnamese Đồng — **VND**
-- WIR Euro — **CHE**
-- WIR Franc — **CHW**
-- Yemeni Rial — **YER**
-- Zambian Kwacha — **ZMW**
-- Zimbabwean Dollar — **ZWL**
-- renminbi — **CNY**
+- **AFN** — Afghan Afghani
+- **ALL** — Albanian Lek
+- **DZD** — Algerian Dinar
+- **AOA** — Angolan Kwanza
+- **ARS** — Argentine Peso
+- **AMD** — Armenian Dram
+- **AWG** — Aruban Florin
+- **AUD** — Australian Dollar
+- **AZN** — Azerbaijani Manat
+- **BSD** — Bahamian Dollar
+- **BHD** — Bahraini Dinar
+- **BDT** — Bangladeshi Taka
+- **BBD** — Barbados Dollar
+- **BYN** — Belarusian Ruble
+- **BZD** — Belize Dollar
+- **BMD** — Bermudian Dollar
+- **BTN** — Bhutanese Ngultrum
+- **BOV** — Bolivian Mvdol
+- **BOB** — Boliviano
+- **BAM** — Bosnia and Herzegovina Convertible Mark
+- **BWP** — Botswana Pula
+- **BRL** — Brazilian Real
+- **BND** — Brunei Dollar
+- **BGN** — Bulgarian Lev
+- **BIF** — Burundian Franc
+- **XAF** — CFA Franc
+- **XOF** — CFA Franc
+- **XPF** — CFP Franc
+- **KHR** — Cambodian Riel
+- **CAD** — Canadian Dollar
+- **CVE** — Cape Verdean Escudo
+- **KYD** — Cayman Islands Dollar
+- **CLP** — Chilean Peso
+- **COP** — Colombian Peso
+- **KMF** — Comoro Franc
+- **CDF** — Congolese Franc
+- **CRC** — Costa Rican Colon
+- **CUP** — Cuban Peso
+- **CZK** — Czech Koruna
+- **DKK** — Danish Krone
+- **DJF** — Djiboutian Franc
+- **DOP** — Dominican Peso
+- **XCD** — East Caribbean Dollar
+- **EGP** — Egyptian Pound
+- **ERN** — Eritrean Nakfa
+- **ETB** — Ethiopian Birr
+- **EUR** — Euro
+- **FKP** — Falkland Islands Pound
+- **FJD** — Fiji Dollar
+- **GMD** — Gambian Dalasi
+- **GEL** — Georgian Lari
+- **GHS** — Ghanaian Cedi
+- **GIP** — Gibraltar Pound
+- **GTQ** — Guatemalan Quetzal
+- **GNF** — Guinean Franc
+- **GYD** — Guyanese Dollar
+- **HTG** — Haitian Gourde
+- **HNL** — Honduran Lempira
+- **HKD** — Hong Kong Dollar
+- **HUF** — Hungarian Forint
+- **ISK** — Icelandic Króna
+- **INR** — Indian Rupee
+- **IDR** — Indonesian Rupiah
+- **IRR** — Iranian Rial
+- **IQD** — Iraqi Dinar
+- **ILS** — Israeli New Shekel
+- **JMD** — Jamaican Dollar
+- **JPY** — Japanese Yen
+- **JOD** — Jordanian Dinar
+- **KZT** — Kazakhstani Tenge
+- **KES** — Kenyan Shilling
+- **KWD** — Kuwaiti Dinar
+- **KGS** — Kyrgyzstani Som
+- **LAK** — Lao Kip
+- **LBP** — Lebanese Pound
+- **LSL** — Lesotho Loti
+- **LRD** — Liberian Dollar
+- **LYD** — Libyan Dinar
+- **MOP** — Macanese Pataca
+- **MKD** — Macedonian Denar
+- **MGA** — Malagasy Ariary
+- **MWK** — Malawian Kwacha
+- **MYR** — Malaysian Ringgit
+- **MVR** — Maldivian Rufiyaa
+- **MRU** — Mauritanian Ouguiya
+- **MUR** — Mauritian Rupee
+- **MXN** — Mexican Peso
+- **MXV** — Mexican Unidad de Inversion (UDI)
+- **MDL** — Moldovan Leu
+- **MNT** — Mongolian Tögrög
+- **MAD** — Moroccan Dirham
+- **MZN** — Mozambican Metical
+- **MMK** — Myanmar Kyat
+- **NAD** — Namibian Dollar
+- **NPR** — Nepalese Rupee
+- **ANG** — Netherlands Antillean Guilder
+- **TWD** — New Taiwan Dollar
+- **NZD** — New Zealand Dollar
+- **NIO** — Nicaraguan Córdoba
+- **NGN** — Nigerian Naira
+- **KPW** — North Korean Won
+- **NOK** — Norwegian Krone
+- **OMR** — Omani Rial
+- **PKR** — Pakistani Rupee
+- **PAB** — Panamanian Balboa
+- **PGK** — Papua New Guinean Kina
+- **PYG** — Paraguayan Guaraní
+- **PEN** — Peruvian Sol
+- **PHP** — Philippine Peso
+- **PLN** — Polish Złoty
+- **GBP** — Pound Sterling
+- **QAR** — Qatari Riyal
+- **RON** — Romanian Leu
+- **RUB** — Russian Ruble
+- **RWF** — Rwandan Franc
+- **SHP** — Saint Helena Pound
+- **SVC** — Salvadoran Colón
+- **WST** — Samoan Tala
+- **SAR** — Saudi Riyal
+- **RSD** — Serbian Dinar
+- **SCR** — Seychelles Rupee
+- **SLE** — Sierra Leonean leone (New Leone)
+- **SLL** — Sierra Leonean leone (Old Leone)
+- **SGD** — Singapore Dollar
+- **SBD** — Solomon Islands Dollar
+- **SOS** — Somalian Shilling
+- **ZAR** — South African Rand
+- **KRW** — South Korean Won
+- **SSP** — South Sudanese Pound
+- **LKR** — Sri Lankan Rupee
+- **SDG** — Sudanese Pound
+- **SRD** — Surinamese Dollar
+- **SZL** — Swazi Lilangeni
+- **SEK** — Swedish Krona
+- **CHF** — Swiss Franc
+- **SYP** — Syrian Pound
+- **STN** — São Tomé and Príncipe Dobra
+- **TJS** — Tajikistani Somoni
+- **TZS** — Tanzanian Shilling
+- **THB** — Thai Baht
+- **TOP** — Tongan Paʻanga
+- **TTD** — Trinidad and Tobago Dollar
+- **TND** — Tunisian Dinar
+- **TRY** — Turkish Lira
+- **TMT** — Turkmenistan Manat
+- **UGX** — Ugandan Shilling
+- **UAH** — Ukrainian Hryvnia
+- **UYW** — Unidad Previsional
+- **CLF** — Unidad de Fomento
+- **COU** — Unidad de Valor Real (UVR)
+- **AED** — United Arab Emirates Dirham
+- **USN** — United States Dollar (Next Day)
+- **USD** — United States Dollar
+- **UYI** — Uruguay Peso en Unidades Indexadas (URUIURUI)
+- **UYU** — Uruguayan Peso
+- **UZS** — Uzbekistani Sum
+- **VUV** — Vanuatu Vatu
+- **VED** — Venezuelan Digital
+- **VES** — Venezuelan Sovereign
+- **VND** — Vietnamese Đồng
+- **CHE** — WIR Euro
+- **CHW** — WIR Franc
+- **YER** — Yemeni Rial
+- **ZMW** — Zambian Kwacha
+- **ZWL** — Zimbabwean Dollar
+- **CNY** — renminbi
