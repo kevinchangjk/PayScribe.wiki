@@ -17,13 +17,14 @@ Here, we will take a look at the various ways that **PayScribe** can help you wh
     e. [View Payments](#view-payments)\
     f. [Edit Payment](#edit-payment)\
     g. [Delete Payment](#delete-payment)\
-    h. [View Balances](#view-balances)\
+    h. [Balances](#balances)\
+    i. [Total Spendings](#total-spendings)\
     i. [Settings](#settings)\
     j. [Cancel](#cancel)
 3.  [Payments](#payments)\
     a. [Payment Details](#payment-details)\
     b. [Splitting the Total](#splitting-the-total)
-4.  [Balances](#balances)\
+4.  [Group Balances](#group-balances)\
     a. [Mechanism](#mechanism)\
     b. [Currency](#currency)
 5.  [Bot Settings](#bot-settings)\
@@ -157,6 +158,38 @@ At any point in time, you can also use `/cancel` to cancel the operation.
 
 With this command, **PayScribe** calculates and displays the most updated balances for the group.
 
+### Total Spendings
+
+`/totalspendings`
+
+This command displays a summary of the current total spendings, comprising of the following items:
+
+**Total Group Spending**: The total amount of money that the whole group has spent
+**Total Individual Spending**: The total amount of money each user has spent, out of the **total group spending**
+**Total Amount Paid per Individual**: The total amount of money each user has paid on behalf of the group
+
+**Note**:
+
+To clarify, the **total individual spending** is the portion of the **total group spending** that each user has used, and represents the amount that the user is supposed to have expensed.
+On the other hand, the **total amount paid per individual** is the amount of money that the user has actually paid out, and represents the amount that the user has already expensed.
+
+Then, the current balance of each user is the **total amount paid** minus the **total individual spending**.
+If you have paid more than your share of the group spending, you are owed money by others.
+
+#### Currencies
+
+As **PayScribe** supports multiple currencies, the bot will display the summary in multiple currencies.
+
+The default summary is dependent on your group settings, notably, whether **Default Currency** is set, and whether **Currency Conversion** is enabled.
+
+- If **Currency Conversion** is enabled, then the default summary will have all currencies combined and converted into the default currency.
+- If **Currency Conversion** is disabled, but **Default Currency** is set, the default summary will show the default currency.
+- If neither setting is on, then the default summary will show the spendings for "No Currency".
+
+Regardless, you can always switch around to the other currencies after the first summary has been displayed, with the buttons below the message.
+
+Do note that the option for a summary converted to a single currency is only available if **Default Currency** is set.
+
 ### Settings
 
 `/settings`
@@ -289,7 +322,7 @@ Alice chooses to split by proportions and enters:
 **PayScribe** will sum up the proportions, thus calculating the original subtotal of the meal.
 Given the grand total of the meal (including the 15% tip), **PayScribe** can then assign each person their fair share of the grand total according to their original meal costs.
 
-## Balances
+## Group Balances
 
 Balances are representations of how much each user owes one another in the group.
 
